@@ -23,10 +23,18 @@ sources:
     year: 2006
     publisher: Neuroscience & Biobehavioral Reviews, 30(2), 239–271
   - type: paper
-    title: "Rethinking the somatic marker hypothesis"
-    author: Bartol & Linquist
+    title: "How do somatic markers feature in decision making?"
+    author: Jordan Bartol & Stefan Linquist
     year: 2015
-    note: 統計手法（反復測定データの集約）への批判
+    publisher: Emotion Review
+    note: 仮説が研究者ごとに異なる意味で解釈されていること、意思決定の計算論的説明を欠くことを指摘した概念的批判
+  - type: paper
+    author: Duplessis-Marcotte et al.
+    title: ソマティック・マーカー仮説の検証における反復測定データの集約の問題を論じた論文
+    year: 2025
+    publisher: Cognitive, Affective, & Behavioral Neuroscience
+    url: https://r-libre.teluq.ca/3560/1/Duplessis_etal%282025%29_CABN.pdf
+    note: 正式な題目はリンク先で要確認。多水準ロジスティックモデルによる分析を提案
 ---
 
 ## 仮説の内容
@@ -45,7 +53,7 @@ sources:
 - 皮膚電位反応と選択の関係は、主張されるほど頑健ではない。
 - 「気づく前に身体が知っている」という物語を支える証拠は、参加者の明示的知識の測定方法に依存している。
 
-さらにバートルとリンクイスト（2015）らは、反復測定データを個人ごとに平均して分析する手法が、生態学的誤謬を生みうると指摘した。
+バートルとリンクイスト（2015）は、この仮説が研究者ごとに異なる意味で解釈されており、意思決定についての計算論的な説明を欠いていると論じた。さらにデュプレシ＝マルコットら（2025）は、反復測定データを個人ごとに平均して分析する従来の手法が、生態学的誤謬を生みうると指摘している。
 
 ## このサイトでの扱い
 

@@ -7,7 +7,7 @@ year: 1975
 fields: [philosophy]
 summary: 身体を主体／客体のいずれかに還元せず、両者が折り重なる「錯綜体」として記述した。日本語圏における独自の身体論の出発点。
 keyPassages:
-  - 「錯綜体（corps complexe）」の概念。ヴァレリーに由来し、身体が単一の統一体ではないことを示す。
+  - 「錯綜体」の概念。ヴァレリーの implexe（構造化された潜在的可能性の総体）に由来し、身体が単一の統一体ではないことを示す。
   - 見る身体でありながら見られる身体であるという層の絡み合いの記述。
 concepts: [lived-body, shinjin-ichinyo]
 translations:

@@ -32,6 +32,16 @@ sources:
     author: Eric-Jan Wagenmakers et al.
     year: 2016
     publisher: Perspectives on Psychological Science, 11(6), 917–928
+  - type: paper
+    title: "When both the original study and its failed replication are correct: Feeling observed eliminates the facial-feedback effect"
+    author: Tom Noah, Yaacov Schul & Ruth Mayo
+    year: 2018
+    publisher: Journal of Personality and Social Psychology, 114(5), 657–664
+  - type: paper
+    title: "A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration"
+    author: Nicholas A. Coles et al.
+    year: 2022
+    publisher: Nature Human Behaviour, 6, 1731–1742
 ---
 
 ## 一言でいうと
@@ -54,7 +64,7 @@ sources:
 2010年代の心理学の再現性危機で、4に属する著名な研究の多くが再現に失敗した。
 
 - **パワーポーズ**：Carney et al.（2010、N=42）は、拡張的な姿勢がテストステロンを上げ、コルチゾールを下げ、リスク選好を高めると報告した。Ranehill et al.（2015、N=200）の追試では、主観的な「力の感覚」は再現したが、ホルモンおよび三つの行動課題への有意な効果は見出されなかった。2016年には原著者の一人ダナ・カーニー自身が、この効果を信じないと表明している。
-- **顔面フィードバック**：ペンを歯でくわえる（笑顔に近い）と漫画が面白く感じられるという古典的知見について、Wagenmakers et al.（2016）は17研究室・計1,894名の登録追試を行い、条件間の平均差が10点尺度で0.03点（95%CI −0.11〜0.16）——実質ゼロであることを示した。
+- **顔面フィードバック**：ペンを歯でくわえる（笑顔に近い）と漫画が面白く感じられるという古典的知見について、Wagenmakers et al.（2016）は17研究室・計1,894名の登録追試を行い、条件間の平均差が10点尺度で0.03点（95%CI −0.11〜0.16）——実質ゼロであることを示した。ただしその後、撮影されていると効果が消えるという指摘（Noah et al. 2018）や、多国間の共同研究で表情の模倣・意図的な笑顔では小さな効果が見られたがペン課題では見られなかったという報告（Coles et al. 2022）もあり、「どの条件で、どの程度の効果があるのか」をめぐる論争が続いている。少なくとも、大きく頑健な効果として実務に用いられる水準にはない。
 - 加齢に関する語のプライミングで歩行が遅くなる、清潔行為が罪悪感を軽減する「マクベス効果」なども同様に再現されていない。
 
 ## このサイトでの扱い

@@ -36,7 +36,7 @@ sources:
   - type: secondary
     title: 宮本常一と土佐源氏の真実
     author: 井出幸男
-    publisher: 新泉社
+    publisher: 梟社
     year: 2016
     note: 「土佐源氏」が、作者不詳の『土佐乞食のいろざんげ』から性描写を除いたものであり、宮本の創作の可能性が高いと論じる
   - type: reference

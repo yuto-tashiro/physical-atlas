@@ -61,7 +61,7 @@ sources:
     author: 木村敏
     publisher: ちくま学芸文庫
     year: 2006
-    note: 初版は弘文堂。初版年は要確認
+    note: 初版は弘文堂（1981）
   - type: translation
     title: ゲシュタルトクライス——知覚と運動の人間学
     author: ヴィクトーア・フォン・ヴァイツゼッカー（木村敏・濱中淑彦訳）

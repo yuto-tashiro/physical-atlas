@@ -1,5 +1,5 @@
 ---
-titleJa: 身体——東洋的心身論の試み
+titleJa: 身体——東洋的身心論の試み
 titleEn: "The Body: Toward an Eastern Mind-Body Theory"
 author: yuasa-yasuo
 year: 1977
@@ -12,11 +12,11 @@ concepts: [shinjin-ichinyo, lived-body, embodiment]
 translations:
   - title: 身体論——東洋的心身論と現代
     publisher: 講談社学術文庫
-    note: 『身体——東洋的心身論の試み』（創文社、1977）の文庫版
+    note: 『身体——東洋的身心論の試み』（創文社、1977）の文庫版
 reviewStatus: researched
 sources:
   - type: primary
-    title: 身体——東洋的心身論の試み
+    title: 身体——東洋的身心論の試み
     author: 湯浅泰雄
     publisher: 創文社
     year: 1977

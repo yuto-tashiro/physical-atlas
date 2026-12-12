@@ -38,7 +38,7 @@ sources:
     author: 矢内原忠雄訳
     publisher: 岩波文庫
     year: 1938
-    note: 原著1899年版の全訳。改版1974。邦訳には他に桜井鴎村訳（1908）などがある
+    note: 改版1974。底本とした原著の版（初版か増訂版か）は要確認。邦訳には他に桜井鴎村訳（1908）などがある
   - type: primary
     title: The Invention of a New Religion
     author: Basil Hall Chamberlain

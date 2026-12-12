@@ -41,18 +41,19 @@ sources:
     publisher: 紀伊國屋書店
     year: 2016
   - type: paper
-    title: The body keeps the score — a critical evaluation of its neurobiological and treatment claims
+    title: "Evaluating evidence behind popular trauma narratives: neurobiological and treatment claims in The Body Keeps the Score"
     author: Michael S. Scheeringa
     publisher: BJPsych Bulletin（Cambridge University Press）
     year: 2025
     url: https://www.cambridge.org/core/product/5DE000F0254747495B1CAFF4051C3B75/core-reader
-    note: 書中の122の主張（神経生物学42、治療効果51、その他29）を検討。論題は要約、正式な題目はリンク先で要確認
+    note: 書中の122の主張（神経生物学42、治療効果51、その他29）を検討。2025年11月オンライン公開
   - type: paper
     title: "The body does not keep the score: trauma, predictive coding, and the restoration of metastability"
     author: Steven Kotler, Michael Mannino, Glenn Fox & Karl Friston
     publisher: Frontiers in Systems Neuroscience, 20, 1812957
     year: 2026
     url: https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2026.1812957/full
+    note: 2026年10月に一部記述の訂正（Correction, 10.3389/fnsys.2026.2015379）が出ている
   - type: paper
     title: The body keeps the score — memory and the evolving psychobiology of posttraumatic stress
     author: Bessel van der Kolk

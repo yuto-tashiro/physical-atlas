@@ -25,7 +25,7 @@ steps:
 reviewStatus: researched
 sources:
   - type: secondary
-    title: 身体——東洋的心身論の試み
+    title: 身体——東洋的身心論の試み
     author: 湯浅泰雄
     publisher: 創文社
     year: 1977

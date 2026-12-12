@@ -14,7 +14,8 @@ concepts: [aesthetics-sensory-cognition]
 translations:
   - title: 美学
     translator: 松尾大
-    note: 玉川大学出版部版と講談社学術文庫版がある。刊行年は要確認。
+    publisher: 玉川大学出版部（1987）／講談社学術文庫（2016）
+    note: 刊行年は版元書誌で再確認することが望ましい
 reviewStatus: researched
 sources:
   - type: primary

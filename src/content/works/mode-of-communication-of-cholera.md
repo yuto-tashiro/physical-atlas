@@ -1,5 +1,5 @@
 ---
-titleJa: コレラの伝染様式について
+titleJa: コレラの感染様式について
 titleEn: On the Mode of Communication of Cholera
 author: john-snow
 year: 1849
@@ -14,9 +14,10 @@ readingGuide:
   - 第2版のブロード・ストリートと水道会社の比較の章から読む。
 concepts: [evidence-based-medicine]
 translations:
-  - title: コレラの伝染様式について
+  - title: コレラの感染様式について
+    translator: 山本太郎
     publisher: 岩波文庫
-    note: 山本太郎訳として刊行されたとする情報があるが、訳者・刊行年は要確認
+    year: 2022
 reviewStatus: researched
 sources:
   - type: primary

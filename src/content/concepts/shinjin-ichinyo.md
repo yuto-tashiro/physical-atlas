@@ -25,7 +25,7 @@ sources:
     author: 貝原益軒
     year: 1713
   - type: primary
-    title: 身体——東洋的心身論の試み
+    title: 身体——東洋的身心論の試み
     author: 湯浅泰雄
     year: 1977
 ---

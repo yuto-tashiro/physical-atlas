@@ -25,11 +25,11 @@ relatedPeople:
   - id: merleau-ponty
     relation: criticism
     confidence: high
-    note: 『ボディ・コンシャス』で、メルロ＝ポンティが前反省的な身体を称揚する一方、反省的な身体意識を高める実践を軽視したと論じた。
+    note: 『ボディ・コンシャスネス』（仮訳）で、メルロ＝ポンティが前反省的な身体を称揚する一方、反省的な身体意識を高める実践を軽視したと論じた。
   - id: foucault
     relation: response_to
     confidence: high
-    note: 『ボディ・コンシャス』の一章をフーコーに充て、晩年の「自己への配慮」を身体実践の観点から読み直した。
+    note: 『ボディ・コンシャスネス』（仮訳）の一章をフーコーに充て、晩年の「自己への配慮」を身体実践の観点から読み直した。
   - id: william-james
     relation: response_to
     confidence: high
