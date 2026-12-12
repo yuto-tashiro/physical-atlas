@@ -23,14 +23,20 @@ sources:
     author: James J. Gibson
     year: 1979
   - type: paper
-    title: "Visual perception of eyeheight-scaled information about affordances"
-    author: William Warren
+    title: "Perceiving affordances: Visual guidance of stair climbing"
+    author: William H. Warren Jr.
     year: 1984
-    publisher: Journal of Experimental Psychology, 10(5), 683–703
+    publisher: "Journal of Experimental Psychology: Human Perception and Performance, 10(5), 683–703"
+    url: https://pubmed.ncbi.nlm.nih.gov/6238127/
+  - type: paper
+    title: "Changing affordances in stair climbing: The perception of maximum climbability in young and older adults"
+    author: J. Konczak, H. J. Meeuwsen & M. E. Cress
+    year: 1992
+    url: https://pubmed.ncbi.nlm.nih.gov/1500869/
 ---
 
 ## 身体論としての読みどころ
 
-アフォーダンスは環境にも身体にも属さない。同じ高さの段差が、脚の長い人には登れて短い人には登れない。ウォーレン（1984）は、階段が「登れる」と知覚される境界が、絶対的な高さではなく脚長との比で決まることを実験的に示した。
+同じ段差でも、誰が登るかでその意味は変わる。ウォーレン（1984）は、登れると判断する段差の高さを脚長との比で説明した。コンチャクら（1992）が若年者と高齢者を比較すると、高齢者の判断には、脚長だけを用いるモデルよりも脚の筋力と関節の柔軟性を含むモデルの方がよく当てはまった。
 
 なおデザイン領域で使われる「アフォーダンス」は、ドナルド・ノーマンによる再解釈を経ており、ギブソンの原義とは異なる。混同しやすいので注意が必要である。

@@ -8,7 +8,7 @@ summary: 情動の身体的標識が意思決定を導いているとするソ�
 keyPassages:
   - フィネアス・ゲージの症例（鉄棒が前頭葉を貫通した後の人格変化）から始まる構成。
   - 前頭前野腹内側部損傷患者が、知能は保たれているのに生活上の意思決定に失敗する事例。
-  - アイオワ・ギャンブリング課題における皮膚電位反応の議論。
+  - アイオワ・ギャンブリング課題における皮膚コンダクタンス反応の議論。
 concepts: [somatic-marker, interoception, affect]
 translations:
   - title: デカルトの誤り——情動、理性、人間の脳
@@ -18,6 +18,11 @@ translations:
     note: 講談社『生存する脳』（2000）の改題改訳
 reviewStatus: researched
 sources:
+  - type: paper
+    title: Deciding advantageously before knowing the advantageous strategy
+    author: Antoine Bechara et al.
+    year: 1997
+    url: https://pubmed.ncbi.nlm.nih.gov/9036851/
   - type: primary
     title: Descartes' Error
     author: Antonio Damasio
