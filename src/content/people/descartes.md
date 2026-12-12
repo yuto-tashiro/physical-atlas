@@ -12,7 +12,7 @@ keywords: [mind-body-dualism, res-cogitans, res-extensa, mechanism, pineal-gland
 headline: 心と身体を別の実体として切り分け、身体を物理法則で動く機械として説明した。
 summary: 考えるもの（res cogitans）と延長を持つもの（res extensa）を峻別し、身体を機械として説明した。この切断によって、身体は物理学の対象になり、心は身体の外側に置かれる。身体をめぐる三つの系譜が決定的に分岐する分水嶺であり、以後の身体論はほぼすべてこの分岐への応答として書かれている。
 works: [meditations, passions-of-the-soul]
-concepts: [mind-body-dualism]
+concepts: [mind-body-dualism, pain-and-nociception]
 relatedPeople:
   - id: aristotle
     relation: contrast

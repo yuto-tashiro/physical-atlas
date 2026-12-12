@@ -21,6 +21,10 @@ relatedPeople:
     relation: criticism
     confidence: medium
     note: 現象学的な主体を出発点とすることを退けた。
+  - id: bentham
+    relation: response_to
+    confidence: high
+    note: 『監獄の誕生』第3部第3章「一望監視方式」で、ベンサムが構想した監獄パノプティコンを、近代の規律権力の図式として分析した。
   - id: vesalius
     relation: criticism
     confidence: medium

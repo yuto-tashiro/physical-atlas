@@ -15,9 +15,9 @@ works: ["perceptual-learning-development", "differentiation-enrichment"]
 concepts: ["perceptual-learning"]
 relatedPeople:
   - id: gibson
-    relation: conceptual_parallel
-    confidence: medium
-    note: 1955年の知覚学習論文の共著者。二人が共同で分化説を論じた。
+    relation: direct_influence
+    confidence: high
+    note: 夫ジェームズ・ギブソンとは長く共同研究を行い、1955年の知覚学習論文（Psychological Review）を共著して分化説を示した。影響は双方向で、のちのアフォーダンス研究にも共通の基盤がある。
 reviewStatus: researched
 sources:
   - type: primary

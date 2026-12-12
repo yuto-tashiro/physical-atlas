@@ -12,7 +12,7 @@ keywords: [proprioception, reflex, integration, synapse]
 headline: 身体が自分自身の位置と運動を感じていることを、固有受容感覚として概念化した。
 summary: 『神経系の統合作用』（1906）で感覚受容器を外受容・内受容・固有受容に分類し、proprioception（固有受容感覚）の概念を確立した。身体は外界を感じるだけでなく、自分自身の位置・運動・張力を感じている——この当たり前が、初めて科学の対象になった。
 works: [integrative-action]
-concepts: [proprioception, interoception]
+concepts: [proprioception, interoception, pain-and-nociception]
 relatedPeople:
   - id: head-holmes
     relation: conceptual_parallel

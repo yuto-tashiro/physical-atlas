@@ -21,6 +21,18 @@ relatedPeople:
 reviewStatus: researched
 sources:
   - type: primary
+    title: "Personal Knowledge: Towards a Post-Critical Philosophy"
+    author: Michael Polanyi
+    year: 1958
+    publisher: University of Chicago Press / Routledge & Kegan Paul
+    note: 1951–52年のギフォード講義をもとにした主著。
+  - type: translation
+    title: 個人的知識——脱批判哲学をめざして
+    author: マイケル・ポランニー（長尾史郎訳）
+    year: 1985
+    publisher: ハーベスト社
+    url: "https://ndlsearch.ndl.go.jp/en/books/R100000001-I25110237549"
+  - type: primary
     title: The Tacit Dimension
     author: Michael Polanyi
     year: 1966

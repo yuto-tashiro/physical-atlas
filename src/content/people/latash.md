@@ -2,6 +2,7 @@
 nameJa: マーク・ラタッシュ
 nameEn: Mark L. Latash
 birth: 1953
+lifespanLabel: 1953年生（要確認）
 era: contemporary
 region: west
 country: アメリカ

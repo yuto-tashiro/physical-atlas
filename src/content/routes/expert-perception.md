@@ -8,24 +8,22 @@ steps:
     id: gibson
   - kind: work
     id: differentiation-enrichment
-    relation: conceptual_parallel
   - kind: person
     id: eleanor-gibson
-    relation: conceptual_parallel
-    note: 1955年の論文は両者の共著。
+    relation: direct_influence
+    note: 夫婦で長く共同研究を行い、1955年の論文は両者の共著。
   - kind: concept
     id: perceptual-learning
-    relation: conceptual_parallel
   - kind: event
     id: sport-perception-2007
     relation: scientific_extension
   - kind: concept
     id: education-of-attention
-    relation: conceptual_parallel
     note: 視線の違いを測る問いから、学び手に何を示すかという問いへ移る。
   - kind: person
     id: ingold
-    relation: conceptual_parallel
+    relation: direct_influence
+    note: 「注意の教育」はJ・J・ギブソン（1966）の語で、インゴルドが技能伝承の人類学として展開した。
 reviewStatus: researched
 sources:
   - type: paper
@@ -40,7 +38,7 @@ sources:
     year: 1969
     publisher: Appleton-Century-Crofts
     url: "https://wellcomecollection.org/works/qhvt9z44"
-  - type: primary
+  - type: paper
     title: "Perceptual-Cognitive Expertise in Sport: A Meta-Analysis"
     author: Derek T. Y. Mann et al.
     year: 2007

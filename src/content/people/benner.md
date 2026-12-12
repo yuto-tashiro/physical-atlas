@@ -14,9 +14,9 @@ works: ["novice-to-expert"]
 concepts: ["skill-acquisition", "knowing-in-action"]
 relatedPeople:
   - id: dreyfus
-    relation: response_to
+    relation: direct_influence
     confidence: high
-    note: ドレイファス兄弟の技能獲得モデルを臨床看護に応用した。
+    note: ドレイファス兄弟の技能獲得の5段階モデルを臨床看護に直接応用し、看護師の事例研究で検討した。
 reviewStatus: researched
 sources:
   - type: primary
