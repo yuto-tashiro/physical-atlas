@@ -12,8 +12,12 @@ keywords: [normal, pathological, normativity, health, milieu, epistemology]
 headline: 健康とは平均値にあることではなく、新しい規範をつくりだせる力のことである。
 summary: 哲学者であり医師でもあった科学認識論者。医学博士論文『正常と病理』（1943）で、病気を正常値からの量的なずれとみなす見方を批判し、生命そのものが規範をつくりだす働き（規範性）をもつと論じた。健康とは、環境の変化に応じて新しい規範を立てられる余裕のことであり、病気とは規範が縮減した、それ自体一つの新しい生のあり方だとした。フーコーの師でもある。
 works: [normal-and-pathological]
-concepts: [biological-normativity, umwelt]
+concepts: [biological-normativity, umwelt, silence-of-the-organs]
 relatedPeople:
+  - id: leriche
+    relation: response_to
+    confidence: high
+    note: 『正常と病理』第1部第4章でルリッシュの病理観を検討し、「健康とは器官の沈黙のなかの生である」という定義を引き受けつつ、生命の規範性の議論へ組み替えた。
   - id: uexkull
     relation: response_to
     confidence: high

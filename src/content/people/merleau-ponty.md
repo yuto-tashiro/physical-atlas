@@ -30,6 +30,10 @@ relatedPeople:
   - id: varela
     relation: direct_influence
     confidence: high
+  - id: buytendijk
+    relation: direct_influence
+    confidence: medium
+    note: 『行動の構造』（1942）で動物行動を論じる際、ケーラーやユクスキュルと並んで、ボイテンダイクの研究（プレスナーとの共著を含む）を参照している。参照箇所の詳細は要確認。
   - id: gibson
     relation: conceptual_parallel
     confidence: medium
