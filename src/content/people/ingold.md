@@ -14,9 +14,9 @@ works: ["education-of-attention-essay"]
 concepts: ["education-of-attention"]
 relatedPeople:
   - id: gibson
-    relation: response_to
+    relation: direct_influence
     confidence: high
-    note: 生態心理学の知覚論を、技能伝承を考える人類学の議論に取り込む。
+    note: 「注意の教育」はJ・J・ギブソン『知覚システムとしての感覚』（1966）の語で、インゴルドはこれを受け継ぎ、技能伝承の人類学として展開した。
 reviewStatus: researched
 sources:
   - type: primary

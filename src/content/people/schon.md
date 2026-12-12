@@ -15,9 +15,9 @@ works: ["reflective-practitioner"]
 concepts: ["knowing-in-action", "reflection-in-action"]
 relatedPeople:
   - id: dewey
-    relation: conceptual_parallel
-    confidence: medium
-    note: 実践のなかで問いを立て直す過程を、デューイの探究論と比較できる。
+    relation: direct_influence
+    confidence: high
+    note: ハーバード大学に提出した博士論文（1954年または1955年、資料により異なる）はデューイの探究の理論を主題とした。実践の中で問題状況を捉え直す「行為の中の省察」は、この探究論を土台にしている。
 reviewStatus: researched
 sources:
   - type: primary
@@ -30,6 +30,12 @@ sources:
     author: Donald A. Schön
     publisher: Bringing Design to Software
     url: "https://hci.stanford.edu/publications/bds/9-schon.html"
+  - type: reference
+    title: "Donald Schön (Schon): learning, reflection and change"
+    author: Mark K. Smith
+    publisher: infed.org
+    url: "https://infed.org/dir/donald-schon-learning-reflection-change/"
+    note: 博士論文がデューイの探究論を扱ったことの典拠。提出年は1955年とする。
 ---
 
 ## 図面からの返事

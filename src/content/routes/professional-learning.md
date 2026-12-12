@@ -8,10 +8,9 @@ steps:
     id: dreyfus
   - kind: concept
     id: skill-acquisition
-    relation: conceptual_parallel
   - kind: person
     id: benner
-    relation: reinterpretation
+    relation: direct_influence
     note: ドレイファス兄弟のモデルを看護に応用した。
   - kind: event
     id: expert-pt-2000
@@ -19,13 +18,10 @@ steps:
     note: 隣接する理学療法の領域では何を熟達と捉えたか。
   - kind: concept
     id: deliberate-practice
-    relation: conceptual_parallel
   - kind: work
     id: two-courses-of-expertise
-    relation: conceptual_parallel
   - kind: concept
     id: adaptive-expertise
-    relation: conceptual_parallel
 reviewStatus: researched
 sources:
   - type: primary

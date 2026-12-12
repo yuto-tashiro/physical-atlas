@@ -9,7 +9,7 @@ people: []
 concepts: ["perceptual-learning", "education-of-attention"]
 reviewStatus: researched
 sources:
-  - type: primary
+  - type: paper
     title: "Perceptual-Cognitive Expertise in Sport: A Meta-Analysis"
     author: Derek T. Y. Mann et al.
     year: 2007

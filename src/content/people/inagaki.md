@@ -2,6 +2,7 @@
 nameJa: 稲垣佳世子
 nameEn: Kayoko Inagaki
 birth: 1944
+lifespanLabel: 1944年生（要確認）
 era: late-c20
 region: east-asia
 country: 日本

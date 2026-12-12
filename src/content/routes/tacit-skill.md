@@ -8,21 +8,18 @@ steps:
     id: ryle
   - kind: concept
     id: knowing-how
-    relation: conceptual_parallel
   - kind: person
     id: polanyi
     relation: conceptual_parallel
     note: ライルの問いを、部分と全体の関係から読み直す。
   - kind: concept
     id: tacit-knowledge
-    relation: conceptual_parallel
   - kind: person
     id: schon
-    relation: conceptual_parallel
-    note: うまくいっていた仕事が中断したときに注目する。
+    relation: direct_influence
+    note: 『省察的実践とは何か』は、行為の中の知をポランニーの暗黙知の議論を引きながら論じる。そのうえで、うまくいっていた仕事が中断したときに注目する。
   - kind: concept
     id: reflection-in-action
-    relation: conceptual_parallel
 reviewStatus: researched
 sources:
   - type: primary

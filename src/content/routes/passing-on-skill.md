@@ -8,24 +8,20 @@ steps:
     id: techniques-du-corps
   - kind: concept
     id: social-body
-    relation: conceptual_parallel
   - kind: concept
     id: tacit-knowledge
-    relation: conceptual_parallel
     note: 伝承される技法のうち、どこまでを言葉にできるか。
   - kind: person
     id: ingold
     relation: conceptual_parallel
   - kind: concept
     id: education-of-attention
-    relation: conceptual_parallel
   - kind: person
     id: inagaki
     relation: conceptual_parallel
     note: 試行錯誤が許される環境に目を移す。
   - kind: concept
     id: adaptive-expertise
-    relation: conceptual_parallel
 reviewStatus: researched
 sources:
   - type: paper

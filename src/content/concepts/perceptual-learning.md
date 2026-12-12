@@ -24,7 +24,7 @@ sources:
     year: 1969
     publisher: Appleton-Century-Crofts
     url: "https://wellcomecollection.org/works/qhvt9z44"
-  - type: primary
+  - type: paper
     title: "Perceptual-Cognitive Expertise in Sport: A Meta-Analysis"
     author: Derek T. Y. Mann et al.
     year: 2007

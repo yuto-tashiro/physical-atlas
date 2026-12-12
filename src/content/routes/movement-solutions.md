@@ -8,17 +8,14 @@ steps:
     id: bernstein
   - kind: concept
     id: degrees-of-freedom
-    relation: conceptual_parallel
   - kind: person
     id: latash
     relation: response_to
     note: 余分に見える自由度が何を可能にするかを問う。
   - kind: concept
     id: motor-abundance
-    relation: conceptual_parallel
   - kind: concept
     id: motor-variability
-    relation: conceptual_parallel
     note: 使える選択肢の数と、実際に観察したばらつきは別の量である。
   - kind: event
     id: variability-learning-2014
@@ -41,6 +38,6 @@ sources:
     title: Relationship between Initial Motor Variability and Learning and Adaptive Ability. A Systematic Review
     author: Miguel López-Fernández et al.
     year: 2025
-    publisher: Neuroscience
+    publisher: Neuroscience 565, 301–311
     url: "https://doi.org/10.1016/j.neuroscience.2024.10.052"
 ---

@@ -22,7 +22,7 @@ sources:
     title: Relationship between Initial Motor Variability and Learning and Adaptive Ability. A Systematic Review
     author: Miguel López-Fernández et al.
     year: 2025
-    publisher: Neuroscience
+    publisher: Neuroscience 565, 301–311
     url: "https://doi.org/10.1016/j.neuroscience.2024.10.052"
   - type: paper
     title: The Bliss (Not the Problem) of Motor Abundance (Not Redundancy)

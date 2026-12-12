@@ -26,6 +26,11 @@ sources:
     year: 1984
     publisher: 乳幼児発達臨床センター年報 6, 27–36
     url: "https://hdl.handle.net/2115/25206"
+  - type: reference
+    title: Hatano, Giyoo, 1935-2006（典拠レコード）
+    publisher: Wellcome Collection
+    url: "https://wellcomecollection.org/concepts/phbpfdv7"
+    note: 生没年の典拠。
 ---
 
 ## いつもの道具を替える
