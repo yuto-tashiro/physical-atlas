@@ -37,6 +37,17 @@ sources:
     year: 2026
     url: https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2026.1812957/full
     note: 2026年10月に一部記述の訂正（Correction, 10.3389/fnsys.2026.2015379）が出ている
+  - type: paper
+    title: Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory
+    author: Paul Grossman
+    year: 2023
+    publisher: Biological Psychology, 180, 108589
+    url: https://pubmed.ncbi.nlm.nih.gov/37230290/
+  - type: secondary
+    title: Polyvagal theory debunked in comprehensive new study（MJA InSight+）
+    year: 2026
+    url: https://insightplus.mja.com.au/2026/9/polyvagal-theory-debunked-in-comprehensive-new-study
+    note: 2026年の批判的研究を紹介する記事。ポージェス側の反論も出ている
 ---
 
 ## 歴史
@@ -58,6 +69,7 @@ sources:
 - **「記録」の比喩**：トラウマの記憶が身体（筋肉や組織）に保存されるという主張には、神経科学的な裏づけが乏しい。Scheeringa（2025）は、書中の神経生物学的主張の多くで、引用された証拠が不完全または選択的だと指摘した。
 - **説明の組み替え**：Kotler・Friston ら（2026）は予測処理の立場から、身体はトラウマの「記録庫」ではなく「伝達者」であり、トラウマは脳による予測の失調として再演されると論じた。身体に働きかける介入の意義を否定するのではなく、その作用の説明を変える提案である。
 - **治療効果**：ヨーガ、ニューロフィードバックなどの身体志向の介入が、既存の標準治療より優れるという証拠は現時点では示されていない。
+- **ポリヴェーガル理論**：トラウマ臨床では、ポージェスのポリヴェーガル理論（迷走神経の系統発生的な階層によって、社会的な関わり・闘争逃走・凍りつきの反応を説明する）がしばしば援用され、『身体はトラウマを記録する』もこれに依拠する部分があるとされる（該当箇所は要確認）。しかし Grossman（2023）は、理論の5つの基本前提が、いずれも支持できないか極めて考えにくいと論じた。ポージェス側は反論しており、論争が続いている。臨床上の比喩として用いる場合も、確立した生理学的事実として伝えるべきではない。
 
 ## 臨床での扱い
 
