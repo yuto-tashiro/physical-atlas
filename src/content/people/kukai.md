@@ -18,7 +18,7 @@ relatedPeople:
   - id: yuasa-yasuo
     relation: reinterpretation
     confidence: high
-    note: 湯浅は『身体——東洋的心身論の試み』で、空海の三密の行を、心身の統一を修行によって達成する東洋的身体論の代表例として論じた（向きは湯浅による再解釈）。
+    note: 湯浅は『身体——東洋的身心論の試み』で、空海の三密の行を、心身の統一を修行によって達成する東洋的身体論の代表例として論じた（向きは湯浅による再解釈）。
   - id: zeami
     relation: conceptual_parallel
     confidence: low
@@ -36,7 +36,7 @@ sources:
     author: 空海（伝）
     note: 成立年は弘仁年間頃とされることが多いが諸説ある。真撰・偽撰をめぐる議論の有無は専門研究で要確認
   - type: secondary
-    title: 身体——東洋的心身論の試み
+    title: 身体——東洋的身心論の試み
     author: 湯浅泰雄
     publisher: 創文社
     year: 1977

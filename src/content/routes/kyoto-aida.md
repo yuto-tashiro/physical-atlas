@@ -16,7 +16,7 @@ steps:
   - kind: person
     id: yuasa-yasuo
     relation: direct_influence
-    note: 『身体——東洋的心身論の試み』で西田・和辻の身体観と、空海・道元の修行論をあわせて分析した。
+    note: 『身体——東洋的身心論の試み』で西田・和辻の身体観と、空海・道元の修行論をあわせて分析した。
   - kind: person
     id: kimura-bin
     relation: conceptual_parallel
@@ -30,7 +30,7 @@ steps:
 reviewStatus: researched
 sources:
   - type: secondary
-    title: 身体——東洋的心身論の試み
+    title: 身体——東洋的身心論の試み
     author: 湯浅泰雄
     publisher: 創文社
     year: 1977

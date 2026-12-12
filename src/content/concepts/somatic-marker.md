@@ -32,6 +32,12 @@ sources:
     author: Barnaby Dunn, Tim Dalgleish & Andrew Lawrence
     year: 2006
     publisher: Neuroscience & Biobehavioral Reviews, 30(2), 239–271
+  - type: paper
+    title: "How do somatic markers feature in decision making?"
+    author: Jordan Bartol & Stefan Linquist
+    year: 2015
+    publisher: Emotion Review
+    note: 仮説が研究者ごとに異なる意味で解釈されていること、意思決定の計算論的説明を欠くことを指摘した概念的批判
 ---
 
 ## 仮説の内容
@@ -50,7 +56,7 @@ sources:
 - 皮膚コンダクタンス反応と選択の関係は、主張されるほど頑健ではない。
 - 「気づく前に身体が知っている」という物語を支える証拠は、参加者の明示的知識の測定方法に依存している。
 
-Duplessis-Marcotteら（2025）は、反復測定値を個人ごとに平均して得た人と人との違いから、同じ人の試行ごとの反応と選択の関係を推論すると、生態学的誤謬が生じうると指摘した。
+バートルとリンクイスト（2015）は、この仮説が研究者ごとに異なる意味で解釈されており、意思決定についての計算論的な説明を欠いていると論じた。Duplessis-Marcotteら（2025）は、反復測定値を個人ごとに平均して得た人と人との違いから、同じ人の試行ごとの反応と選択の関係を推論すると、生態学的誤謬が生じうると指摘した。
 
 ## このサイトでの扱い
 

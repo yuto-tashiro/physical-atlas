@@ -19,6 +19,7 @@ translations:
     translator: 中島盛夫
     publisher: 法政大学出版局
     year: 1982
+    note: 叢書・ウニベルシタス。新装版2009／改装版2015
   - title: 知覚の現象学 1・2
     translator: 竹内芳郎・小木貞孝ほか
     publisher: みすず書房

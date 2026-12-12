@@ -18,6 +18,7 @@ translations:
     translator: カニングハム久子
     publisher: 学習研究社
     year: 1997
+    note: 書名・訳者・版元は確認済み（ISBN 4054007791）。刊行年は国立国会図書館の書誌で要確認
 reviewStatus: researched
 sources:
   - type: primary

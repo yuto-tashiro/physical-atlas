@@ -15,10 +15,10 @@ readingGuide:
 concepts: [evidence-based-medicine]
 translations:
   - title: コレラの感染様式について
-    publisher: 岩波文庫
     translator: 山本太郎
+    publisher: 岩波文庫
     year: 2022
-    note: 原著第2版（1855）の翻訳。
+    note: 原著第2版（1855）の翻訳とされる（底本は岩波文庫の書誌で要確認）
 reviewStatus: researched
 sources:
   - type: primary

@@ -49,6 +49,7 @@ sources:
     author: 中島盛夫訳
     publisher: 法政大学出版局
     year: 1982
+    note: 叢書・ウニベルシタス。新装版2009／改装版2015
   - type: translation
     title: 知覚の現象学
     author: 竹内芳郎・小木貞孝ほか訳

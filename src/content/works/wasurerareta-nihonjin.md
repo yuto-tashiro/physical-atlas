@@ -28,7 +28,7 @@ sources:
   - type: secondary
     title: 宮本常一と土佐源氏の真実
     author: 井出幸男
-    publisher: 新泉社
+    publisher: 梟社
     year: 2016
 ---
 

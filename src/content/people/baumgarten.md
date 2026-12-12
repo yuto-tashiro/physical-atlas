@@ -34,7 +34,7 @@ sources:
   - type: translation
     title: 美学
     author: 松尾大訳
-    note: 玉川大学出版部版および講談社学術文庫版がある。刊行年は要確認。
+    note: 玉川大学出版部（1987）、講談社学術文庫（2016）。刊行年は版元書誌で再確認することが望ましい
   - type: reference
     title: "Alexander Baumgarten"
     publisher: Stanford Encyclopedia of Philosophy

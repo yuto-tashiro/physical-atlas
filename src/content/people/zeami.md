@@ -19,7 +19,7 @@ relatedPeople:
   - id: yuasa-yasuo
     relation: reinterpretation
     confidence: medium
-    note: 湯浅泰雄は『身体——東洋的心身論の試み』で芸道論を修行論の文脈から論じ、世阿弥の稽古論を心身の統一へ至る実践として読み直した。
+    note: 湯浅泰雄は『身体——東洋的身心論の試み』で芸道論を修行論の文脈から論じ、世阿弥の稽古論を心身の統一へ至る実践として読み直した。
   - id: merleau-ponty
     relation: conceptual_parallel
     confidence: low
