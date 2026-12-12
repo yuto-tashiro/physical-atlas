@@ -29,7 +29,7 @@ sources:
     publisher: BJPsych Bulletin（Cambridge University Press）
     year: 2025
     url: https://www.cambridge.org/core/product/5DE000F0254747495B1CAFF4051C3B75/core-reader
-    note: 2025年11月オンライン公開
+    note: BJPsych Bulletin 掲載の批評論文。2025年11月オンライン公開
   - type: paper
     title: "The body does not keep the score: trauma, predictive coding, and the restoration of metastability"
     author: Steven Kotler, Michael Mannino, Glenn Fox & Karl Friston

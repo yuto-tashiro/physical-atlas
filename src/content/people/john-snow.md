@@ -23,6 +23,11 @@ modernLinks:
   - Snow → 麻酔の研究 → 臨床麻酔学
 reviewStatus: researched
 sources:
+  - type: paper
+    title: The enigma of Pacini's Vibrio cholerae discovery
+    author: Gian Piero Carboni
+    year: 2021
+    url: https://pubmed.ncbi.nlm.nih.gov/34738888/
   - type: primary
     title: On the Mode of Communication of Cholera
     author: John Snow
@@ -55,7 +60,7 @@ sources:
 
 ## なぜ重要なのか
 
-スノウの仕事は、病気の原因を、個々の身体の内部をのぞき込むことによってではなく、**多くの身体の分布と比較**によって見いだす方法の、古典的な実例となった。病原体（コレラ菌）が特定される前に、その伝播の仕方を突きとめたのである。
+スノウの仕事は、病気の原因を、個々の身体の内部をのぞき込むことによってではなく、**多くの身体の分布と比較**によって見いだす方法の、古典的な実例となった。スノウが調査した1854年には、フィレンツェでパチーニもコレラ菌を顕微鏡で観察し、報告している。スノウはコレラ菌が病原体として広く認められる前に、水を介した伝播を疫学的に示した。
 
 身体論として見ると、ここで身体は、水道や井戸といったインフラを介して互いにつながった**集団の身体**として捉えられている。
 

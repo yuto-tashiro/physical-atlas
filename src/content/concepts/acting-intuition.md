@@ -23,12 +23,12 @@ sources:
     author: 西田幾多郎
     year: 1936
   - type: paper
-    title: 宗教哲学研究 21 所収論文（行為的直観と歴史性を論じるもの）
+    title: 西田幾多郎の「行為的直観」と歴史性の問題
     author: 杉本耕一
-    publisher: 宗教哲学研究 21
+    publisher: 宗教哲学研究 21, 49–61
     year: 2004
     url: https://www.jstage.jst.go.jp/article/sprj/21/0/21_49/_article/-char/ja
-    note: 行為的直観に歴史性が欠けるという批判を、表面的な理解に基づく誤解として論じる。正式な論題はJ-STAGEで要確認
+    note: 行為的直観に歴史性が欠けるという批判を、表面的な理解に基づく誤解として論じる。
 ---
 
 ## 歴史

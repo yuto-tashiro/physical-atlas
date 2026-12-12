@@ -1,5 +1,5 @@
 ---
-titleJa: 絵で考える——自閉症とともに生きた人生からの報告
+titleJa: 自閉症の才能開発——自閉症と天才をつなぐ環
 titleEn: "Thinking in Pictures: And Other Reports from My Life with Autism"
 author: temple-grandin
 year: 1995
@@ -13,7 +13,12 @@ readingGuide:
   - 感覚の経験を記した章と、動物の理解を記した章を並べて読むと、二つの主題がつながっていることが見える。
   - 視覚的思考の記述は著者個人の経験であり、自閉症全般への一般化には注意する。後年の『自閉症の脳を読み解く』（2013）では思考様式の多様性が論じられる。
 concepts: [umwelt, proprioception]
-translations: []
+translations:
+  - title: 自閉症の才能開発——自閉症と天才をつなぐ環
+    translator: カニングハム久子
+    publisher: 学習研究社
+    year: 1997
+    note: 書名・訳者・版元は確認済み（ISBN 4054007791）。刊行年は国立国会図書館の書誌で要確認
 reviewStatus: researched
 sources:
   - type: primary
@@ -21,7 +26,6 @@ sources:
     author: Temple Grandin
     publisher: Doubleday
     year: 1995
-    note: 邦訳の書誌は要確認（『自閉症の才能開発』として学習研究社から刊行されたとする情報があるが未確認）。日本語の書名は本サイトでの仮訳
 ---
 
 ## 身体論としての読みどころ
