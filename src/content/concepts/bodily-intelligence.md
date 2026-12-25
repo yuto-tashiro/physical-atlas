@@ -6,7 +6,7 @@ fields: ["philosophy", "cognitive-science", "movement-science"]
 themes: ["action", "perception", "environment"]
 originators: []
 relatedPeople: ["polanyi", "ingold", "hatano", "inagaki", "latash"]
-relatedConcepts: ["tacit-knowledge", "perceptual-learning", "adaptive-expertise", "motor-abundance"]
+relatedConcepts: ["physical-intelligence", "tacit-knowledge", "perceptual-learning", "adaptive-expertise", "motor-abundance"]
 works: ["two-courses-of-expertise", "education-of-attention-essay"]
 evidenceStatus: philosophical
 evidenceNote: 本サイトが複数の研究を横断して立てる作業仮説。単一の能力や尺度として検証された定義ではない。
@@ -45,3 +45,5 @@ sources:
 ## 読み分けるポイント
 
 「知覚・調整・学習・適応・協調・創造」を観察の切り口とする。互いに重なるので、六つを採点して足し合わせる根拠はまだない。
+
+神経科学者グラフトンの[フィジカル・インテリジェンス](/concepts/physical-intelligence)は、物理的な世界での行為を支える脳と心の働きに焦点を当てる。ここでいう身体知性は、技能の伝承や教育の研究も含めて読み合わせるための言葉であり、両者は同じものではない。
