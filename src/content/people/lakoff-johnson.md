@@ -12,7 +12,7 @@ keywords: [conceptual-metaphor, embodiment, image-schema]
 headline: 抽象的な思考は、身体経験に由来する比喩の体系によって組み立てられていると論じた。
 summary: 概念メタファー理論を提唱し、「議論は戦争だ」「未来は前方にある」といった比喩体系が、抽象的な概念を身体経験から構造化していると論じた。理性を身体から独立した能力とみなす伝統に対する、言語学の側からの批判である。
 works: [philosophy-in-the-flesh]
-concepts: [embodiment]
+concepts: [embodiment, image-schema]
 relatedPeople:
   - id: merleau-ponty
     relation: conceptual_parallel
@@ -28,6 +28,13 @@ sources:
     title: Metaphors We Live By
     author: George Lakoff & Mark Johnson
     year: 1980
+  - type: translation
+    title: レトリックと人生
+    author: 渡部昇一・楠瀬淳三・下谷和幸訳
+    publisher: 大修館書店
+    year: 1986
+    note: Metaphors We Live By の邦訳
+    url: "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001791299"
   - type: primary
     title: Philosophy in the Flesh
     author: George Lakoff & Mark Johnson
@@ -46,6 +53,8 @@ sources:
 同じことが至るところで起きている。「気分が上がる／落ち込む」「未来は前方にある」「温かい人柄」。これらの方向づけや感覚のメタファーは、直立した身体、前に進む移動、体温という身体条件に由来する。
 
 『肉中の哲学』（1999）は、この主張を哲学史そのものへ向ける。理性は身体から独立した普遍的な能力ではなく、身体を持つ生物としての人間の在り方に条件づけられている、と。
+
+このページでは二人の共同の仕事を扱う。ジョンソンが単独で展開した想像力と美学の議論は、[マーク・ジョンソン](/people/mark-johnson)のページにまとめた。
 
 ## なぜ重要なのか
 
