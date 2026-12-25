@@ -4,7 +4,7 @@ titleEn: Sensibility
 question: 言葉になる前に、身体は何を感じとっているのか。
 summary: 美学（aesthetics）の語源は、感覚・知覚を意味するアイステーシスである。美や心地よさ、場の重さや親密さを感じとることは、知の劣った形なのか、それとも別の型の知なのか。感覚の学として始まった美学が、身体の側へ戻ってくるまでの問い。
 order: 80
-people: [baumgarten, kant, nietzsche, dewey, merleau-ponty, schmitz, bohme, shusterman, zeami, motoori-norinaga, nakamura-yujiro, temple-grandin]
+people: [baumgarten, kant, nietzsche, dewey, merleau-ponty, schmitz, bohme, shusterman, mark-johnson, zeami, motoori-norinaga, nakamura-yujiro, temple-grandin]
 concepts: [aesthetics-sensory-cognition, mono-no-aware, common-sense, atmosphere, somaesthetics, lived-body, interoception]
 reviewStatus: researched
 sources:
@@ -24,7 +24,7 @@ sources:
 
 ## 身体の側へ戻る
 
-20世紀には、美的経験を生活と身体の側へ引き戻す試みが続いた。デューイは美的経験の源を、環境と関わる生きた有機体の経験に求めた。シュミッツは感情を空間に広がる雰囲気として記述し、ベーメはそれを美学の中心に置いた。シュスターマンは、身体を感じ分け整える技法そのものを哲学の課題とした。
+20世紀には、美的経験を生活と身体の側へ引き戻す試みが続いた。デューイは美的経験の源を、環境と関わる生きた有機体の経験に求めた。シュミッツは感情を空間に広がる雰囲気として記述し、ベーメはそれを美学の中心に置いた。シュスターマンは、身体を感じ分け整える技法そのものを哲学の課題とした。同じくデューイに学んだ[マーク・ジョンソン](/people/mark-johnson)は、質や感情を含む美的な次元を、芸術に限らずあらゆる理解の土台とみなした。
 
 東アジアでは、世阿弥が演じる身体を内と外から捉える「離見の見」を説き、中村雄二郎は感覚の統合の基盤に触覚的な身体を置いた。ここでは美は、鑑賞の判断というより、身体と身体のあいだで生じ、稽古によって到達されるものとして考えられている。
 

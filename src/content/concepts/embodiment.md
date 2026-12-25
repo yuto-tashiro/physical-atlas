@@ -7,7 +7,7 @@ themes: [mind, body, action, environment]
 year: 1991
 originators: [varela, merleau-ponty, gibson]
 relatedPeople: [andy-clark, yuasa-yasuo]
-relatedConcepts: [enactivism, extended-mind, affordance, lived-body, motor-intentionality]
+relatedConcepts: [image-schema, enactivism, extended-mind, affordance, lived-body, motor-intentionality]
 works: [the-embodied-mind, philosophy-in-the-flesh]
 evidenceStatus: contested
 evidenceNote: 「認知は身体に依存する」という広い主張と、社会的プライミング実験に基づく個別の主張は峻別が必要。後者の著名な研究の多くは大規模追試で再現に失敗している。
