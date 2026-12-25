@@ -4,8 +4,8 @@ titleEn: Bodily Intelligence and Expertise
 question: 身体は、どのようにして賢くなるのか。
 summary: 道具のわずかな手応えに気づき、手を止め、やり方を変える。こうした一瞬の判断はどう育つのか。言葉にしにくい知、知覚の変化、練習の仕方、未知の状況への適応から熟達を考える。
 order: 25
-people: ["polanyi", "ryle", "schon", "ingold", "hatano", "inagaki", "ericsson", "eleanor-gibson", "latash", "benner", "dreyfus", "bernstein"]
-concepts: ["bodily-intelligence", "knowing-how", "tacit-knowledge", "perceptual-learning", "education-of-attention", "knowing-in-action", "reflection-in-action", "skill-acquisition", "routine-expertise", "adaptive-expertise", "deliberate-practice", "motor-abundance", "motor-variability"]
+people: ["polanyi", "ryle", "schon", "ingold", "hatano", "inagaki", "ericsson", "eleanor-gibson", "latash", "benner", "dreyfus", "bernstein", "scott-grafton"]
+concepts: ["bodily-intelligence", "physical-intelligence", "knowing-how", "tacit-knowledge", "perceptual-learning", "education-of-attention", "knowing-in-action", "reflection-in-action", "skill-acquisition", "routine-expertise", "adaptive-expertise", "deliberate-practice", "motor-abundance", "motor-variability"]
 reviewStatus: researched
 sources:
   - type: primary
